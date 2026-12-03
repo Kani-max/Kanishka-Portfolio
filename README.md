@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kanishka-portfolio.amplify.app">Live Portfolio</a> ·
+  <a href="https://kanishka-portfolio.amplify.app">Portfolio</a> ·
   <a href="https://github.com/Kani-max">GitHub</a> ·
   <a href="https://www.linkedin.com/in/kanishka-k-906055380/">LinkedIn</a>
 </p>
@@ -54,16 +54,22 @@ A multi-vendor e-commerce project focused on product management and online shopp
 
 **Technologies:** C++ · PostgreSQL
 
+[View Repository](https://github.com/Kani-max/KaniMart)
+
+
 ### 04. Smiggy — Surplus Food Delivery App
 A food delivery concept focused on connecting surplus food with people who can make use of it.
 
 **Technologies:** React.js · Node.js
 
+[View Repository](https://github.com/Kani-max/Smiggy)
+
+
 ## Technology Stack
 
 | Category | Technologies |
 |---|---|
-| Programming | Python, C, C++, JavaScript |
+| Programming | Python, C, C++ |
 | Frontend | HTML, CSS, React.js |
 | Backend | Flask, Node.js |
 | Database | PostgreSQL |
